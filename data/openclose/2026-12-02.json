@@ -1,0 +1,1003 @@
+{
+  "recorded_at": "2026-12-02T04:13:07+00:00",
+  "recorded_by": "telegram",
+  "mode": "live",
+  "markets": [
+    "in"
+  ],
+  "target_date": null,
+  "report": {
+    "sections": [
+      {
+        "market": "in",
+        "snapshot": {
+          "market": "in",
+          "mode": "live",
+          "date": "02-Dec-2026",
+          "time_local": "09:43",
+          "tz_label": "IST",
+          "state": "OPEN"
+        },
+        "universes": [
+          {
+            "key": "in100",
+            "title": "NIFTY 100",
+            "unavailable": false,
+            "gainers": [
+              {
+                "symbol": "ABB",
+                "name": "ABB India Limited",
+                "session_date": "2026-12-02",
+                "price": 7459.5,
+                "prev_close": 7313.0,
+                "change": 146.5,
+                "change_pct": 2.0032818268836317,
+                "volume": 131739,
+                "volume_change_pct": -73.53033365615292,
+                "wk52_high": 7924.5,
+                "wk52_low": 4637.5
+              },
+              {
+                "symbol": "TATACAP",
+                "name": "Tata Capital Limited",
+                "session_date": "2026-12-02",
+                "price": 345.25,
+                "prev_close": 338.8500061035156,
+                "change": 6.399993896484375,
+                "change_pct": 1.8887394957075005,
+                "volume": 154167,
+                "volume_change_pct": -84.74331214225205,
+                "wk52_high": 390.2,
+                "wk52_low": 296.0
+              },
+              {
+                "symbol": "HINDALCO",
+                "name": "Hindalco Industries Limited",
+                "session_date": "2026-12-02",
+                "price": 925.2999877929688,
+                "prev_close": 910.2999877929688,
+                "change": 15.0,
+                "change_pct": 1.6478084369052501,
+                "volume": 2070184,
+                "volume_change_pct": -81.76099958459304,
+                "wk52_high": 1176.0,
+                "wk52_low": 800.95
+              },
+              {
+                "symbol": "ADANIGREEN",
+                "name": "Adani Green Energy Limited",
+                "session_date": "2026-12-02",
+                "price": 1233.5999755859375,
+                "prev_close": 1215.0,
+                "change": 18.5999755859375,
+                "change_pct": 1.5308621881430042,
+                "volume": 734191,
+                "volume_change_pct": -92.77034627925279,
+                "wk52_high": 1631.5,
+                "wk52_low": 765.0
+              },
+              {
+                "symbol": "AXISBANK",
+                "name": "Axis Bank Limited",
+                "session_date": "2026-12-02",
+                "price": 1407.5,
+                "prev_close": 1391.0,
+                "change": 16.5,
+                "change_pct": 1.186196980589504,
+                "volume": 551248,
+                "volume_change_pct": -95.01448495214612,
+                "wk52_high": 1458.9,
+                "wk52_low": 1150.3
+              },
+              {
+                "symbol": "SIEMENS",
+                "name": "Siemens Limited",
+                "session_date": "2026-12-02",
+                "price": 3752.0,
+                "prev_close": 3708.60009765625,
+                "change": 43.39990234375,
+                "change_pct": 1.1702502615792343,
+                "volume": 100610,
+                "volume_change_pct": -47.53857304501536,
+                "wk52_high": 4149.4,
+                "wk52_low": 2826.0
+              },
+              {
+                "symbol": "TVSMOTOR",
+                "name": "TVS Motor Company Limited",
+                "session_date": "2026-12-02",
+                "price": 4421.7998046875,
+                "prev_close": 4371.0,
+                "change": 50.7998046875,
+                "change_pct": 1.1622009766071837,
+                "volume": 125031,
+                "volume_change_pct": -91.96444409025355,
+                "wk52_high": 4636.1,
+                "wk52_low": 3228.0
+              },
+              {
+                "symbol": "CUMMINSIND",
+                "name": "Cummins India Limited",
+                "session_date": "2026-12-02",
+                "price": 4333.0,
+                "prev_close": 4284.0,
+                "change": 49.0,
+                "change_pct": 1.1437908496732025,
+                "volume": 63359,
+                "volume_change_pct": -91.84105779470715,
+                "wk52_high": 6100.0,
+                "wk52_low": 3883.1
+              },
+              {
+                "symbol": "ADANIPORTS",
+                "name": "Adani Ports and Special Economic Zone Limited",
+                "session_date": "2026-12-02",
+                "price": 1884.5,
+                "prev_close": 1867.5999755859375,
+                "change": 16.9000244140625,
+                "change_pct": 0.9049060095837878,
+                "volume": 293869,
+                "volume_change_pct": -93.64216474782866,
+                "wk52_high": 1979.0,
+                "wk52_low": 1292.0
+              },
+              {
+                "symbol": "PIDILITIND",
+                "name": "Pidilite Industries Limited",
+                "session_date": "2026-12-02",
+                "price": 1585.800048828125,
+                "prev_close": 1573.0,
+                "change": 12.800048828125,
+                "change_pct": 0.8137348269628099,
+                "volume": 110569,
+                "volume_change_pct": -95.47784483841032,
+                "wk52_high": 1707.5,
+                "wk52_low": 1259.0
+              }
+            ],
+            "losers": [
+              {
+                "symbol": "GRASIM",
+                "name": "Grasim Industries Limited",
+                "session_date": "2026-12-02",
+                "price": 3134.300048828125,
+                "prev_close": 3239.0,
+                "change": -104.699951171875,
+                "change_pct": -3.2324776527284653,
+                "volume": 69091,
+                "volume_change_pct": -95.70537656197651,
+                "wk52_high": 3411.1,
+                "wk52_low": 2502.5
+              },
+              {
+                "symbol": "BPCL",
+                "name": "Bharat Petroleum Corporation Limited",
+                "session_date": "2026-12-02",
+                "price": 293.1499938964844,
+                "prev_close": 302.6000061035156,
+                "change": -9.45001220703125,
+                "change_pct": -3.1229385381434924,
+                "volume": 1781371,
+                "volume_change_pct": -64.2529847858997,
+                "wk52_high": 391.65,
+                "wk52_low": 266.6
+              },
+              {
+                "symbol": "MARUTI",
+                "name": "Maruti Suzuki India Limited",
+                "session_date": "2026-12-02",
+                "price": 13487.0,
+                "prev_close": 13880.0,
+                "change": -393.0,
+                "change_pct": -2.831412103746398,
+                "volume": 87964,
+                "volume_change_pct": -84.41122992567493,
+                "wk52_high": 17370.0,
+                "wk52_low": 10985.0
+              },
+              {
+                "symbol": "TCS",
+                "name": "Tata Consultancy Services Limited",
+                "session_date": "2026-12-02",
+                "price": 2553.60009765625,
+                "prev_close": 2625.10009765625,
+                "change": -71.5,
+                "change_pct": -2.723705662265483,
+                "volume": 578548,
+                "volume_change_pct": -77.75081519095217,
+                "wk52_high": 3350.0,
+                "wk52_low": 1976.8
+              },
+              {
+                "symbol": "TITAN",
+                "name": "Titan Company Limited",
+                "session_date": "2026-12-02",
+                "price": 4587.60009765625,
+                "prev_close": 4710.0,
+                "change": -122.39990234375,
+                "change_pct": -2.5987240412685777,
+                "volume": 220095,
+                "volume_change_pct": -81.17713564401144,
+                "wk52_high": 5186.7,
+                "wk52_low": 3751.0
+              },
+              {
+                "symbol": "LTM",
+                "name": "LTM Limited",
+                "session_date": "2026-12-02",
+                "price": 4265.0,
+                "prev_close": 4365.0,
+                "change": -100.0,
+                "change_pct": -2.290950744558992,
+                "volume": 72739,
+                "volume_change_pct": -75.78353364184173,
+                "wk52_high": 6429.5,
+                "wk52_low": 3528.0
+              },
+              {
+                "symbol": "INDIGO",
+                "name": "InterGlobe Aviation Limited",
+                "session_date": "2026-12-02",
+                "price": 5524.0,
+                "prev_close": 5644.10009765625,
+                "change": -120.10009765625,
+                "change_pct": -2.127887450226518,
+                "volume": 108556,
+                "volume_change_pct": -91.55340976731338,
+                "wk52_high": 5805.5,
+                "wk52_low": 3895.2
+              },
+              {
+                "symbol": "DMART",
+                "name": "Avenue Supermarts Limited",
+                "session_date": "2026-12-02",
+                "price": 3539.199951171875,
+                "prev_close": 3614.800048828125,
+                "change": -75.60009765625,
+                "change_pct": -2.091404687259497,
+                "volume": 30247,
+                "volume_change_pct": -96.83108920766229,
+                "wk52_high": 4644.0,
+                "wk52_low": 3102.3
+              },
+              {
+                "symbol": "HDFCAMC",
+                "name": "HDFC Asset Management Company Limited",
+                "session_date": "2026-12-02",
+                "price": 2586.800048828125,
+                "prev_close": 2641.0,
+                "change": -54.199951171875,
+                "change_pct": -2.052251085644642,
+                "volume": 84654,
+                "volume_change_pct": -92.94088804685728,
+                "wk52_high": 2901.5,
+                "wk52_low": 2205.6
+              },
+              {
+                "symbol": "VEDL",
+                "name": "Vedanta Limited",
+                "session_date": "2026-12-02",
+                "price": 238.5800018310547,
+                "prev_close": 243.52000427246094,
+                "change": -4.94000244140625,
+                "change_pct": -2.02858178167538,
+                "volume": 2640395,
+                "volume_change_pct": -60.20195391231632,
+                "wk52_high": 795.0,
+                "wk52_low": 221.6
+              }
+            ],
+            "verified": 20,
+            "target": 20
+          },
+          {
+            "key": "in500x",
+            "title": "NIFTY 500 EX-NIFTY 100",
+            "unavailable": false,
+            "gainers": [
+              {
+                "symbol": "TECHNOE",
+                "name": "Techno Electric & Engineering Company Limited",
+                "session_date": "2026-12-02",
+                "price": 977.0499877929688,
+                "prev_close": 895.0499877929688,
+                "change": 82.0,
+                "change_pct": 9.161499482525793,
+                "volume": 894392,
+                "volume_change_pct": 842.2984533692949,
+                "wk52_high": 1383.9,
+                "wk52_low": 802.0
+              },
+              {
+                "symbol": "BBOX",
+                "name": "Black Box Limited",
+                "session_date": "2026-12-02",
+                "price": 930.9000244140625,
+                "prev_close": 878.7999877929688,
+                "change": 52.10003662109375,
+                "change_pct": 5.928543166225861,
+                "volume": 1022338,
+                "volume_change_pct": 44.29530390795253,
+                "wk52_high": 1103.0,
+                "wk52_low": 444.3
+              },
+              {
+                "symbol": "GLENMARK",
+                "name": "Glenmark Pharmaceuticals Limited",
+                "session_date": "2026-12-02",
+                "price": 2905.0,
+                "prev_close": 2779.0,
+                "change": 126.0,
+                "change_pct": 4.534005037783375,
+                "volume": 56041,
+                "volume_change_pct": -92.49292372898384,
+                "wk52_high": 2922.3,
+                "wk52_low": 1842.0
+              },
+              {
+                "symbol": "HEGRAPHITE",
+                "name": "HEG LIMITED",
+                "session_date": "2026-12-02",
+                "price": 552.0999755859375,
+                "prev_close": 529.7999877929688,
+                "change": 22.29998779296875,
+                "change_pct": 4.2091333157378195,
+                "volume": 336980,
+                "volume_change_pct": -47.65001413688858,
+                "wk52_high": 589.9,
+                "wk52_low": 529.8
+              },
+              {
+                "symbol": "AEGISLOG",
+                "name": "Aegis Logistics Limited",
+                "session_date": "2026-12-02",
+                "price": 1330.699951171875,
+                "prev_close": 1280.5999755859375,
+                "change": 50.0999755859375,
+                "change_pct": 3.9122268109535376,
+                "volume": 202564,
+                "volume_change_pct": -61.39741053698769,
+                "wk52_high": 1528.7,
+                "wk52_low": 576.1
+              },
+              {
+                "symbol": "CMPDI",
+                "name": "Central Mine Planning & Design Institute Limited",
+                "session_date": "2026-12-02",
+                "price": 195.22999572753906,
+                "prev_close": 188.00999450683594,
+                "change": 7.220001220703125,
+                "change_pct": 3.840222026303293,
+                "volume": 192434,
+                "volume_change_pct": -69.05713288771042,
+                "wk52_high": 283.69,
+                "wk52_low": 150.16
+              },
+              {
+                "symbol": "SCHAEFFLER",
+                "name": "Schaeffler India Limited",
+                "session_date": "2026-12-02",
+                "price": 3796.39990234375,
+                "prev_close": 3659.199951171875,
+                "change": 137.199951171875,
+                "change_pct": 3.7494521480832472,
+                "volume": 22211,
+                "volume_change_pct": -96.10264958764697,
+                "wk52_high": 4467.7,
+                "wk52_low": 3420.0
+              },
+              {
+                "symbol": "FORCEMOT",
+                "name": "Force Motors Limited",
+                "session_date": "2026-12-02",
+                "price": 21925.0,
+                "prev_close": 21137.0,
+                "change": 788.0,
+                "change_pct": 3.728059800350097,
+                "volume": 26673,
+                "volume_change_pct": -88.89749129006881,
+                "wk52_high": 26450.0,
+                "wk52_low": 16184.0
+              },
+              {
+                "symbol": "STLTECH",
+                "name": "Sterlite Technologies Limited",
+                "session_date": "2026-12-02",
+                "price": 663.8499755859375,
+                "prev_close": 642.75,
+                "change": 21.0999755859375,
+                "change_pct": 3.2827655520711785,
+                "volume": 443210,
+                "volume_change_pct": -82.55229175122302,
+                "wk52_high": 1051.1,
+                "wk52_low": 84.6
+              },
+              {
+                "symbol": "IGL",
+                "name": "Indraprastha Gas Limited",
+                "session_date": "2026-12-02",
+                "price": 152.08999633789062,
+                "prev_close": 147.3699951171875,
+                "change": 4.720001220703125,
+                "change_pct": 3.2028237613428807,
+                "volume": 133425,
+                "volume_change_pct": -90.22994860334214,
+                "wk52_high": 200.23,
+                "wk52_low": 125.63
+              }
+            ],
+            "losers": [
+              {
+                "symbol": "GODFRYPHLP",
+                "name": "Godfrey Phillips India Limited",
+                "session_date": "2026-12-02",
+                "price": 1816.300048828125,
+                "prev_close": 1930.0,
+                "change": -113.699951171875,
+                "change_pct": -5.8911891798898965,
+                "volume": 155407,
+                "volume_change_pct": -96.59186281396379,
+                "wk52_high": 2938.0,
+                "wk52_low": 1641.2
+              },
+              {
+                "symbol": "AFCONS",
+                "name": "Afcons Infrastructure Limited",
+                "session_date": "2026-12-02",
+                "price": 234.25999450683594,
+                "prev_close": 245.25999450683594,
+                "change": -11.0,
+                "change_pct": -4.485036388473622,
+                "volume": 4722176,
+                "volume_change_pct": -93.82693897156558,
+                "wk52_high": 415.4,
+                "wk52_low": 203.6
+              },
+              {
+                "symbol": "TIINDIA",
+                "name": "Tube Investments of India Limited",
+                "session_date": "2026-12-02",
+                "price": 2255.0,
+                "prev_close": 2348.5,
+                "change": -93.5,
+                "change_pct": -3.9812646370023423,
+                "volume": 50447,
+                "volume_change_pct": -87.43790169355621,
+                "wk52_high": 3335.2,
+                "wk52_low": 2005.2
+              },
+              {
+                "symbol": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "session_date": "2026-12-02",
+                "price": 149.6199951171875,
+                "prev_close": 155.77000427246094,
+                "change": -6.1500091552734375,
+                "change_pct": -3.948134420357538,
+                "volume": 778183,
+                "volume_change_pct": -88.6455900752527,
+                "wk52_high": 201.75,
+                "wk52_low": 97.35
+              },
+              {
+                "symbol": "INDIANB",
+                "name": "Indian Bank",
+                "session_date": "2026-12-02",
+                "price": 926.0999755859375,
+                "prev_close": 961.1500244140625,
+                "change": -35.050048828125,
+                "change_pct": -3.646678243543952,
+                "volume": 187512,
+                "volume_change_pct": -90.59782475166057,
+                "wk52_high": 1000.9,
+                "wk52_low": 764.05
+              },
+              {
+                "symbol": "EMCURE",
+                "name": "Emcure Pharmaceuticals Limited",
+                "session_date": "2026-12-02",
+                "price": 2238.89990234375,
+                "prev_close": 2323.10009765625,
+                "change": -84.2001953125,
+                "change_pct": -3.6244755616621362,
+                "volume": 7114996,
+                "volume_change_pct": 1296.008766508328,
+                "wk52_high": 2429.9,
+                "wk52_low": 1356.0
+              },
+              {
+                "symbol": "HINDPETRO",
+                "name": "Hindustan Petroleum Corporation Limited",
+                "session_date": "2026-12-02",
+                "price": 370.70001220703125,
+                "prev_close": 383.8999938964844,
+                "change": -13.199981689453125,
+                "change_pct": -3.438390700525095,
+                "volume": 1080334,
+                "volume_change_pct": -68.01710200781622,
+                "wk52_high": 508.45,
+                "wk52_low": 316.2
+              },
+              {
+                "symbol": "FORTIS",
+                "name": "Fortis Healthcare Limited",
+                "session_date": "2026-12-02",
+                "price": 812.7999877929688,
+                "prev_close": 839.0,
+                "change": -26.20001220703125,
+                "change_pct": -3.1227666516127828,
+                "volume": 188757,
+                "volume_change_pct": -91.85590117853144,
+                "wk52_high": 1010.1,
+                "wk52_low": 704.95
+              },
+              {
+                "symbol": "PAYTM",
+                "name": "One97 Communications Limited",
+                "session_date": "2026-12-02",
+                "price": 1761.800048828125,
+                "prev_close": 1816.0,
+                "change": -54.199951171875,
+                "change_pct": -2.9845788090239536,
+                "volume": 1497061,
+                "volume_change_pct": -46.352110046439186,
+                "wk52_high": 1960.0,
+                "wk52_low": 930.6
+              },
+              {
+                "symbol": "PHOENIXLTD",
+                "name": "The Phoenix Mills Limited",
+                "session_date": "2026-12-02",
+                "price": 2265.199951171875,
+                "prev_close": 2331.60009765625,
+                "change": -66.400146484375,
+                "change_pct": -2.8478359797257324,
+                "volume": 72792,
+                "volume_change_pct": -95.47346649934893,
+                "wk52_high": 2331.6,
+                "wk52_low": 1465.6
+              }
+            ],
+            "verified": 20,
+            "target": 20
+          },
+          {
+            "key": "inmicro",
+            "title": "NIFTY MICROCAP 250",
+            "unavailable": false,
+            "gainers": [
+              {
+                "symbol": "SIGMAADV",
+                "name": "Sigma Advanced Systems Limited",
+                "session_date": "2026-12-02",
+                "price": 1059.6500244140625,
+                "prev_close": 974.9000244140625,
+                "change": 84.75,
+                "change_pct": 8.693199084791972,
+                "volume": 283718,
+                "volume_change_pct": 35.08193911461954,
+                "wk52_high": 1165.0,
+                "wk52_low": 140.1
+              },
+              {
+                "symbol": "WEBELSOLAR",
+                "name": "Websol Energy System Limited",
+                "session_date": "2026-12-02",
+                "price": 67.66000366210938,
+                "prev_close": 62.59000015258789,
+                "change": 5.070003509521484,
+                "change_pct": 8.100341104268004,
+                "volume": 649582,
+                "volume_change_pct": -54.34272721202472,
+                "wk52_high": 128.31,
+                "wk52_low": 50.4
+              },
+              {
+                "symbol": "UTLSOLAR",
+                "name": "Fujiyama Power Systems Limited",
+                "session_date": "2026-12-02",
+                "price": 317.04998779296875,
+                "prev_close": 296.8500061035156,
+                "change": 20.199981689453125,
+                "change_pct": 6.80477725252568,
+                "volume": 337103,
+                "volume_change_pct": -50.513068191827315,
+                "wk52_high": 494.25,
+                "wk52_low": 172.0
+              },
+              {
+                "symbol": "JUSTDIAL",
+                "name": "Just Dial Limited",
+                "session_date": "2026-12-02",
+                "price": 717.6500244140625,
+                "prev_close": 677.1500244140625,
+                "change": 40.5,
+                "change_pct": 5.980949352404532,
+                "volume": 76702,
+                "volume_change_pct": -47.50645031036772,
+                "wk52_high": 838.3,
+                "wk52_low": 480.5
+              },
+              {
+                "symbol": "BORORENEW",
+                "name": "Borosil Renewables Limited",
+                "session_date": "2026-12-02",
+                "price": 410.8999938964844,
+                "prev_close": 387.8500061035156,
+                "change": 23.04998779296875,
+                "change_pct": 5.943015967574021,
+                "volume": 1554946,
+                "volume_change_pct": 6.463554992903324,
+                "wk52_high": 669.9,
+                "wk52_low": 358.95
+              },
+              {
+                "symbol": "GUJALKALI",
+                "name": "Gujarat Alkalies and Chemicals Limited",
+                "session_date": "2026-12-02",
+                "price": 601.0499877929688,
+                "prev_close": 568.0499877929688,
+                "change": 33.0,
+                "change_pct": 5.8093478935215055,
+                "volume": 26561,
+                "volume_change_pct": 13.805218732593513,
+                "wk52_high": 815.0,
+                "wk52_low": 409.15
+              },
+              {
+                "symbol": "AKUMS",
+                "name": "Akums Drugs and Pharmaceuticals Limited",
+                "session_date": "2026-12-02",
+                "price": 795.2999877929688,
+                "prev_close": 754.7000122070312,
+                "change": 40.5999755859375,
+                "change_pct": 5.379617719523769,
+                "volume": 66272,
+                "volume_change_pct": -72.85124965691274,
+                "wk52_high": 838.8,
+                "wk52_low": 409.3
+              },
+              {
+                "symbol": "OMNI",
+                "name": "Omnitech Engineering Limited",
+                "session_date": "2026-12-02",
+                "price": 600.9000244140625,
+                "prev_close": 571.75,
+                "change": 29.1500244140625,
+                "change_pct": 5.09838643009401,
+                "volume": 27311,
+                "volume_change_pct": -19.571811408546104,
+                "wk52_high": 764.85,
+                "wk52_low": 176.25
+              },
+              {
+                "symbol": "INDIGOPNTS",
+                "name": "Indigo Paints Limited",
+                "session_date": "2026-12-02",
+                "price": 1033.5,
+                "prev_close": 983.7999877929688,
+                "change": 49.70001220703125,
+                "change_pct": 5.051841108325989,
+                "volume": 14437,
+                "volume_change_pct": -36.65204036858271,
+                "wk52_high": 1315.0,
+                "wk52_low": 708.05
+              },
+              {
+                "symbol": "KSCL",
+                "name": "Kaveri Seed Company Limited",
+                "session_date": "2026-12-02",
+                "price": 728.75,
+                "prev_close": 694.6500244140625,
+                "change": 34.0999755859375,
+                "change_pct": 4.908943264588645,
+                "volume": 8619,
+                "volume_change_pct": -77.72925764192141,
+                "wk52_high": 1025.0,
+                "wk52_low": 642.95
+              }
+            ],
+            "losers": [
+              {
+                "symbol": "SGMART",
+                "name": "SG Mart Limited",
+                "session_date": "2026-12-02",
+                "price": 828.0,
+                "prev_close": 882.1500244140625,
+                "change": -54.1500244140625,
+                "change_pct": -6.138414432401084,
+                "volume": 1217025,
+                "volume_change_pct": -77.23524024652026,
+                "wk52_high": 1254.4,
+                "wk52_low": 313.1
+              },
+              {
+                "symbol": "BLUESTONE",
+                "name": "BlueStone Jewellery and Lifestyle Limited",
+                "session_date": "2026-12-02",
+                "price": 662.7000122070312,
+                "prev_close": 695.4000244140625,
+                "change": -32.70001220703125,
+                "change_pct": -4.702331184785904,
+                "volume": 47464,
+                "volume_change_pct": -91.36083581328892,
+                "wk52_high": 969.9,
+                "wk52_low": 399.8
+              },
+              {
+                "symbol": "BECTORFOOD",
+                "name": "Mrs. Bectors Food Specialities Limited",
+                "session_date": "2026-12-02",
+                "price": 218.16000366210938,
+                "prev_close": 228.7899932861328,
+                "change": -10.629989624023438,
+                "change_pct": -4.646177689567567,
+                "volume": 60783,
+                "volume_change_pct": -92.78842218038021,
+                "wk52_high": 279.9,
+                "wk52_low": 165.0
+              },
+              {
+                "symbol": "PICCADIL",
+                "name": "Piccadily Agro Industries Limited",
+                "session_date": "2026-12-02",
+                "price": 496.6499938964844,
+                "prev_close": 515.4500122070312,
+                "change": -18.800018310546875,
+                "change_pct": -3.6473019430244613,
+                "volume": 33221,
+                "volume_change_pct": -55.428993090494394,
+                "wk52_high": 809.7,
+                "wk52_low": 495.1
+              },
+              {
+                "symbol": "SJS",
+                "name": "S.J.S. Enterprises Limited",
+                "session_date": "2026-12-02",
+                "price": 2093.60009765625,
+                "prev_close": 2169.60009765625,
+                "change": -76.0,
+                "change_pct": -3.5029496948354852,
+                "volume": 11593,
+                "volume_change_pct": -92.04061736193118,
+                "wk52_high": 2590.0,
+                "wk52_low": 1503.0
+              },
+              {
+                "symbol": "SUVEN",
+                "name": "Suven Life Sciences Limited",
+                "session_date": "2026-12-02",
+                "price": 292.6000061035156,
+                "prev_close": 303.04998779296875,
+                "change": -10.449981689453125,
+                "change_pct": -3.4482699588795636,
+                "volume": 156214,
+                "volume_change_pct": -91.90385418707365,
+                "wk52_high": 403.35,
+                "wk52_low": 124.11
+              },
+              {
+                "symbol": "KITEX",
+                "name": "Kitex Garments Limited",
+                "session_date": "2026-12-02",
+                "price": 158.39999389648438,
+                "prev_close": 163.85000610351562,
+                "change": -5.45001220703125,
+                "change_pct": -3.32622032591692,
+                "volume": 3032609,
+                "volume_change_pct": -93.8795735500681,
+                "wk52_high": 230.9,
+                "wk52_low": 110.0
+              },
+              {
+                "symbol": "KWIL",
+                "name": "Kwality Walls (India) Limited",
+                "session_date": "2026-12-02",
+                "price": 40.41999816894531,
+                "prev_close": 41.720001220703125,
+                "change": -1.3000030517578125,
+                "change_pct": -3.116018728956075,
+                "volume": 2287474,
+                "volume_change_pct": -73.18291208631462,
+                "wk52_high": 50.68,
+                "wk52_low": 22.24
+              },
+              {
+                "symbol": "RESPONIND",
+                "name": "Responsive Industries Limited",
+                "session_date": "2026-12-02",
+                "price": 142.4199981689453,
+                "prev_close": 146.8699951171875,
+                "change": -4.4499969482421875,
+                "change_pct": -3.029888402114766,
+                "volume": 109545,
+                "volume_change_pct": -97.13289125584834,
+                "wk52_high": 240.9,
+                "wk52_low": 117.25
+              },
+              {
+                "symbol": "LUMAXTECH",
+                "name": "Lumax Auto Technologies Limited",
+                "session_date": "2026-12-02",
+                "price": 2432.300048828125,
+                "prev_close": 2499.300048828125,
+                "change": -67.0,
+                "change_pct": -2.680750557797774,
+                "volume": 14284,
+                "volume_change_pct": -94.06926388952323,
+                "wk52_high": 2537.8,
+                "wk52_low": 1221.2
+              }
+            ],
+            "verified": 20,
+            "target": 20
+          }
+        ],
+        "indices": [
+          {
+            "label": "Nifty 50",
+            "level": 25647.2,
+            "change": -246.04999999999927,
+            "change_pct": -0.9502476514149412
+          },
+          {
+            "label": "Sensex",
+            "level": 83625.1,
+            "change": -857.9781249999942,
+            "change_pct": -1.0155621031356616
+          },
+          {
+            "label": "Nifty Bank",
+            "level": 63578.8,
+            "change": -589.2507812499971,
+            "change_pct": -0.9182930976955544
+          },
+          {
+            "label": "Nifty Midcap 150",
+            "level": 22799.35,
+            "change": -145.80039062500146,
+            "change_pct": -0.6354300936923605
+          },
+          {
+            "label": "Nifty Smallcap 100",
+            "level": 19787.75,
+            "change": null,
+            "change_pct": null
+          },
+          {
+            "label": "Nifty Microcap 250",
+            "level": 25223.7,
+            "change": null,
+            "change_pct": null
+          }
+        ],
+        "volume_buckets": [
+          {
+            "label": "+200% or more",
+            "rows": [
+              {
+                "symbol": "EMCURE",
+                "name": "Emcure Pharmaceuticals Limited",
+                "session_date": "2026-12-02",
+                "price": 2238.89990234375,
+                "prev_close": 2323.10009765625,
+                "change": -84.2001953125,
+                "change_pct": -3.6244755616621362,
+                "volume": 7114996,
+                "volume_change_pct": 1296.008766508328,
+                "wk52_high": 2429.9,
+                "wk52_low": 1356.0
+              },
+              {
+                "symbol": "TECHNOE",
+                "name": "Techno Electric & Engineering Company Limited",
+                "session_date": "2026-12-02",
+                "price": 977.0499877929688,
+                "prev_close": 895.0499877929688,
+                "change": 82.0,
+                "change_pct": 9.161499482525793,
+                "volume": 894392,
+                "volume_change_pct": 842.2984533692949,
+                "wk52_high": 1383.9,
+                "wk52_low": 802.0
+              }
+            ]
+          },
+          {
+            "label": "+100% to +200%",
+            "rows": [
+              {
+                "symbol": "APLAPOLLO",
+                "name": "APL Apollo Tubes Limited",
+                "session_date": "2026-12-02",
+                "price": 1633.199951171875,
+                "prev_close": 1587.4000244140625,
+                "change": 45.7999267578125,
+                "change_pct": 2.885216457944686,
+                "volume": 11980309,
+                "volume_change_pct": 113.11439803228262,
+                "wk52_high": 2312.3,
+                "wk52_low": 1342.2
+              },
+              {
+                "symbol": "AMAGI",
+                "name": "Amagi Media Labs Limited",
+                "session_date": "2026-12-02",
+                "price": 597.4000244140625,
+                "prev_close": 585.5499877929688,
+                "change": 11.85003662109375,
+                "change_pct": 2.0237446619644595,
+                "volume": 280944,
+                "volume_change_pct": 110.63427800269905,
+                "wk52_high": 727.4,
+                "wk52_low": 310.2
+              }
+            ]
+          },
+          {
+            "label": "+50% to +100%",
+            "rows": [
+              {
+                "symbol": "CAMPUS",
+                "name": "Campus Activewear Limited",
+                "session_date": "2026-12-02",
+                "price": 210.22000122070312,
+                "prev_close": 202.85000610351562,
+                "change": 7.3699951171875,
+                "change_pct": 3.633224005636236,
+                "volume": 1826386,
+                "volume_change_pct": 52.873131236361715,
+                "wk52_high": 284.75,
+                "wk52_low": 182.15
+              }
+            ]
+          }
+        ],
+        "catalysts": [
+          {
+            "symbol": "TECHNOE",
+            "change_pct": 9.161499482525793,
+            "headline": "Techno Electric & Engineering tanks 13% as Q4 profit falls 15% YoY - Business Standard",
+            "publisher": "Business Standard"
+          },
+          {
+            "symbol": "SIGMAADV",
+            "change_pct": 8.693199084791972,
+            "headline": "SIGMA ADVANCED SYSTEM LTD Share Price - Live NSE: SIGMAADV Stock Price & Chart - Upstox",
+            "publisher": "Upstox"
+          },
+          {
+            "symbol": "WEBELSOLAR",
+            "change_pct": 8.100341104268004,
+            "headline": "Websol Energy System (NSE:WEBELSOLAR): What Does Its Q2 FY27 Reg 74(5) Certificate Mean? - Kalkine India",
+            "publisher": "Kalkine India"
+          },
+          {
+            "symbol": "UTLSOLAR",
+            "change_pct": 6.80477725252568,
+            "headline": "ETFs Investing in Fujiyama Power Systems Limited Stocks - TradingView",
+            "publisher": "TradingView"
+          }
+        ],
+        "volume_computed": 748,
+        "session_date": "2026-12-02",
+        "captured_at": "2026-12-02T04:12:17.372224+00:00",
+        "mode": "live",
+        "finalized": false
+      }
+    ],
+    "total_verified": 60,
+    "total_target": 60,
+    "mode": "live",
+    "volume_computed": 748,
+    "source": "Yahoo Finance regular-session bars (includePrePost=false); Indian universes: official NSE index constituent CSVs.",
+    "session_date": "2026-12-02",
+    "target_date": null,
+    "markets": [
+      "in"
+    ],
+    "finalized": false
+  },
+  "session_date": "2026-12-02",
+  "finalized": false
+}
