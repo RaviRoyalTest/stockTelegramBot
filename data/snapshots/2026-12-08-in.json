@@ -1,0 +1,900 @@
+{
+  "session": "2026-12-08",
+  "market": "in",
+  "universe": "nifty500",
+  "recorded_at": "2026-12-08T10:25:15+00:00",
+  "recorded_by": "auto-refresh",
+  "status": "finalized",
+  "finalized": true,
+  "gap_downs": [
+    {
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power Limited",
+      "price": 186.94,
+      "prev_close": 197.76,
+      "open": 187.75,
+      "gap_pct": -5.06,
+      "move_from_open_pct": -0.43,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics Limited",
+      "price": 409.25,
+      "prev_close": 420.9,
+      "open": 414.4,
+      "gap_pct": -1.54,
+      "move_from_open_pct": -1.24,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics Limited",
+      "price": 409.25,
+      "prev_close": 420.9,
+      "open": 414.4,
+      "gap_pct": -1.54,
+      "move_from_open_pct": -1.24,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "POONAWALLA",
+      "name": "Poonawalla Fincorp Limited",
+      "price": 504.95,
+      "prev_close": 507.0,
+      "open": 500.0,
+      "gap_pct": -1.38,
+      "move_from_open_pct": 0.99,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "NHPC",
+      "name": "NHPC Limited",
+      "price": 79.6,
+      "prev_close": 78.99,
+      "open": 78.2,
+      "gap_pct": -1.0,
+      "move_from_open_pct": 1.79,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance Limited",
+      "price": 1080.5,
+      "prev_close": 1087.9,
+      "open": 1077.4,
+      "gap_pct": -0.97,
+      "move_from_open_pct": 0.29,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Limited",
+      "price": 958.45,
+      "prev_close": 963.05,
+      "open": 954.0,
+      "gap_pct": -0.94,
+      "move_from_open_pct": 0.47,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI Life Insurance Company Limited",
+      "price": 1821.0,
+      "prev_close": 1832.0,
+      "open": 1818.0,
+      "gap_pct": -0.76,
+      "move_from_open_pct": 0.17,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "name": "Max Healthcare Institute Limited",
+      "price": 1072.2,
+      "prev_close": 1088.7,
+      "open": 1081.1,
+      "gap_pct": -0.7,
+      "move_from_open_pct": -0.82,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Limited",
+      "price": 1327.1,
+      "prev_close": 1339.0,
+      "open": 1329.9,
+      "gap_pct": -0.68,
+      "move_from_open_pct": -0.21,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank Limited",
+      "price": 83.69,
+      "prev_close": 83.98,
+      "open": 83.43,
+      "gap_pct": -0.65,
+      "move_from_open_pct": 0.31,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank Limited",
+      "price": 83.69,
+      "prev_close": 83.98,
+      "open": 83.43,
+      "gap_pct": -0.65,
+      "move_from_open_pct": 0.31,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "WIPRO",
+      "name": "Wipro Limited",
+      "price": 202.36,
+      "prev_close": 200.9,
+      "open": 199.7,
+      "gap_pct": -0.6,
+      "move_from_open_pct": 1.33,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "WIPRO",
+      "name": "Wipro Limited",
+      "price": 202.36,
+      "prev_close": 200.9,
+      "open": 199.7,
+      "gap_pct": -0.6,
+      "move_from_open_pct": 1.33,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "CROMPTON",
+      "name": "Crompton Greaves Consumer Electricals Limited",
+      "price": 194.5,
+      "prev_close": 195.81,
+      "open": 194.69,
+      "gap_pct": -0.57,
+      "move_from_open_pct": -0.1,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "NIFTYBEES",
+      "name": "Nippon India ETF Nifty 50 BeES",
+      "price": 296.29,
+      "prev_close": 295.1,
+      "open": 293.5,
+      "gap_pct": -0.54,
+      "move_from_open_pct": 0.95,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "name": "Aurobindo Pharma Limited",
+      "price": 1890.7,
+      "prev_close": 1915.0,
+      "open": 1905.0,
+      "gap_pct": -0.52,
+      "move_from_open_pct": -0.75,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "WHIRLPOOL",
+      "name": "Whirlpool of India Limited",
+      "price": 808.7,
+      "prev_close": 820.25,
+      "open": 816.1,
+      "gap_pct": -0.51,
+      "move_from_open_pct": -0.91,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "INDHOTEL",
+      "name": "The Indian Hotels Company Limited",
+      "price": 904.5,
+      "prev_close": 906.9,
+      "open": 902.35,
+      "gap_pct": -0.5,
+      "move_from_open_pct": 0.24,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "name": "Jubilant Ingrevia Limited",
+      "price": 599.5,
+      "prev_close": 600.65,
+      "open": 597.65,
+      "gap_pct": -0.5,
+      "move_from_open_pct": 0.31,
+      "date": "2026-12-08"
+    }
+  ],
+  "top_gainers": [
+    {
+      "symbol": "GODREJPROP",
+      "name": "Godrej Properties Limited",
+      "price": 1873.1,
+      "prev_close": 1791.0,
+      "change": 82.1,
+      "change_pct": 4.58,
+      "volume": 1565043,
+      "volume_change_pct": 114.8,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "SRF",
+      "name": "SRF Limited",
+      "price": 2722.4,
+      "prev_close": 2622.6,
+      "change": 99.8,
+      "change_pct": 3.81,
+      "volume": 1247038,
+      "volume_change_pct": 613.4,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "name": "Jindal Steel Limited",
+      "price": 1151.9,
+      "prev_close": 1110.0,
+      "change": 41.9,
+      "change_pct": 3.77,
+      "volume": 1596987,
+      "volume_change_pct": 72.5,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "TITAN",
+      "name": "Titan Company Limited",
+      "price": 4828.7,
+      "prev_close": 4668.4,
+      "change": 160.3,
+      "change_pct": 3.43,
+      "volume": 2112251,
+      "volume_change_pct": 161.0,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "name": "Hero MotoCorp Limited",
+      "price": 5575.0,
+      "prev_close": 5415.0,
+      "change": 160.0,
+      "change_pct": 2.95,
+      "volume": 1333352,
+      "volume_change_pct": 19.4,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies Limited",
+      "price": 1555.0,
+      "prev_close": 1512.0,
+      "change": 43.0,
+      "change_pct": 2.84,
+      "volume": 6377882,
+      "volume_change_pct": -2.9,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "name": "Muthoot Finance Limited",
+      "price": 2620.0,
+      "prev_close": 2548.4,
+      "change": 71.6,
+      "change_pct": 2.81,
+      "volume": 1364796,
+      "volume_change_pct": -16.6,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "VBL",
+      "name": "Varun Beverages Limited",
+      "price": 446.9,
+      "prev_close": 435.4,
+      "change": 11.5,
+      "change_pct": 2.64,
+      "volume": 6276464,
+      "volume_change_pct": 57.0,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "IPCALAB",
+      "name": "Ipca Laboratories Limited",
+      "price": 1845.4,
+      "prev_close": 1798.8,
+      "change": 46.6,
+      "change_pct": 2.59,
+      "volume": 212590,
+      "volume_change_pct": 47.7,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "name": "Cholamandalam Investment and Finance Company Limited",
+      "price": 1759.5,
+      "prev_close": 1716.8,
+      "change": 42.7,
+      "change_pct": 2.49,
+      "volume": 3297473,
+      "volume_change_pct": 136.4,
+      "date": "2026-12-08"
+    }
+  ],
+  "top_losers": [
+    {
+      "symbol": "ADANIPOWER",
+      "name": "Adani Power Limited",
+      "price": 186.94,
+      "prev_close": 197.76,
+      "change": -10.82,
+      "change_pct": -5.47,
+      "volume": 1173446786,
+      "volume_change_pct": 13510.3,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "name": "Tata Elxsi Limited",
+      "price": 3927.0,
+      "prev_close": 4071.0,
+      "change": -144.0,
+      "change_pct": -3.54,
+      "volume": 1152029,
+      "volume_change_pct": -65.9,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "SUNTV",
+      "name": "Sun TV Network Limited",
+      "price": 635.25,
+      "prev_close": 658.2,
+      "change": -22.95,
+      "change_pct": -3.49,
+      "volume": 394164,
+      "volume_change_pct": 79.1,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "GODREJCP",
+      "name": "Godrej Consumer Products Limited",
+      "price": 898.7,
+      "prev_close": 925.0,
+      "change": -26.3,
+      "change_pct": -2.84,
+      "volume": 1338758,
+      "volume_change_pct": 53.0,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics Limited",
+      "price": 409.25,
+      "prev_close": 420.9,
+      "change": -11.65,
+      "change_pct": -2.77,
+      "volume": 28261322,
+      "volume_change_pct": 389.4,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC Limited",
+      "price": 322.5,
+      "prev_close": 328.75,
+      "change": -6.25,
+      "change_pct": -1.9,
+      "volume": 15775522,
+      "volume_change_pct": 97.2,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Limited",
+      "price": 1427.0,
+      "prev_close": 1454.0,
+      "change": -27.0,
+      "change_pct": -1.86,
+      "volume": 7229389,
+      "volume_change_pct": 78.9,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "ADANIENT",
+      "name": "Adani Enterprises Limited",
+      "price": 2566.8,
+      "prev_close": 2613.9,
+      "change": -47.1,
+      "change_pct": -1.8,
+      "volume": 2315349,
+      "volume_change_pct": 180.2,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "QUESS",
+      "name": "Quess Corp Limited",
+      "price": 336.2,
+      "prev_close": 342.35,
+      "change": -6.15,
+      "change_pct": -1.8,
+      "volume": 257939,
+      "volume_change_pct": 19.7,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "name": "Balrampur Chini Mills Limited",
+      "price": 678.7,
+      "prev_close": 690.55,
+      "change": -11.85,
+      "change_pct": -1.72,
+      "volume": 454833,
+      "volume_change_pct": -54.5,
+      "date": "2026-12-08"
+    }
+  ],
+  "universes": [
+    {
+      "key": "in100",
+      "title": "NIFTY 100",
+      "gainers": [
+        {
+          "symbol": "TITAN",
+          "name": "Titan Company Limited",
+          "price": 4828.7,
+          "prev_close": 4668.4,
+          "change": 160.3,
+          "change_pct": 3.43,
+          "volume": 2112251,
+          "volume_change_pct": 161.0,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "name": "Hero MotoCorp Limited",
+          "price": 5575.0,
+          "prev_close": 5415.0,
+          "change": 160.0,
+          "change_pct": 2.95,
+          "volume": 1333352,
+          "volume_change_pct": 19.4,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies Limited",
+          "price": 1555.0,
+          "prev_close": 1512.0,
+          "change": 43.0,
+          "change_pct": 2.84,
+          "volume": 6377882,
+          "volume_change_pct": -2.9,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "name": "Muthoot Finance Limited",
+          "price": 2620.0,
+          "prev_close": 2548.4,
+          "change": 71.6,
+          "change_pct": 2.81,
+          "volume": 1364796,
+          "volume_change_pct": -16.6,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "VBL",
+          "name": "Varun Beverages Limited",
+          "price": 446.9,
+          "prev_close": 435.4,
+          "change": 11.5,
+          "change_pct": 2.64,
+          "volume": 6276464,
+          "volume_change_pct": 57.0,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "GAIL",
+          "name": "GAIL (India) Limited",
+          "price": 201.0,
+          "prev_close": 196.41,
+          "change": 4.59,
+          "change_pct": 2.34,
+          "volume": 12996696,
+          "volume_change_pct": -33.1,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "BPCL",
+          "name": "Bharat Petroleum Corporation Limited",
+          "price": 299.5,
+          "prev_close": 293.6,
+          "change": 5.9,
+          "change_pct": 2.01,
+          "volume": 5253504,
+          "volume_change_pct": 139.6,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "name": "UltraTech Cement Limited",
+          "price": 12307.0,
+          "prev_close": 12070.0,
+          "change": 237.0,
+          "change_pct": 1.96,
+          "volume": 237112,
+          "volume_change_pct": 117.3,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "TATASTEEL",
+          "name": "Tata Steel Limited",
+          "price": 165.6,
+          "prev_close": 162.5,
+          "change": 3.1,
+          "change_pct": 1.91,
+          "volume": 37103867,
+          "volume_change_pct": 96.9,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "IOC",
+          "name": "Indian Oil Corporation Limited",
+          "price": 147.7,
+          "prev_close": 145.0,
+          "change": 2.7,
+          "change_pct": 1.86,
+          "volume": 12043188,
+          "volume_change_pct": -14.3,
+          "date": "2026-12-08"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "GODREJCP",
+          "name": "Godrej Consumer Products Limited",
+          "price": 898.7,
+          "prev_close": 925.0,
+          "change": -26.3,
+          "change_pct": -2.84,
+          "volume": 1338758,
+          "volume_change_pct": 53.0,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "BEL",
+          "name": "Bharat Electronics Limited",
+          "price": 409.25,
+          "prev_close": 420.9,
+          "change": -11.65,
+          "change_pct": -2.77,
+          "volume": 28261322,
+          "volume_change_pct": 389.4,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "NTPC",
+          "name": "NTPC Limited",
+          "price": 322.5,
+          "prev_close": 328.75,
+          "change": -6.25,
+          "change_pct": -1.9,
+          "volume": 15775522,
+          "volume_change_pct": 97.2,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "AXISBANK",
+          "name": "Axis Bank Limited",
+          "price": 1427.0,
+          "prev_close": 1454.0,
+          "change": -27.0,
+          "change_pct": -1.86,
+          "volume": 7229389,
+          "volume_change_pct": 78.9,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "DIVISLAB",
+          "name": "Divi's Laboratories Limited",
+          "price": 12705.0,
+          "prev_close": 12875.0,
+          "change": -170.0,
+          "change_pct": -1.32,
+          "volume": 623326,
+          "volume_change_pct": 13.0,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "name": "Bharti Airtel Limited",
+          "price": 2033.8,
+          "prev_close": 2055.0,
+          "change": -21.2,
+          "change_pct": -1.03,
+          "volume": 6813152,
+          "volume_change_pct": 76.4,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "POWERGRID",
+          "name": "Power Grid Corporation of India Limited",
+          "price": 262.6,
+          "prev_close": 265.3,
+          "change": -2.7,
+          "change_pct": -1.02,
+          "volume": 10301894,
+          "volume_change_pct": 66.8,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "RELIANCE",
+          "name": "Reliance Industries Limited",
+          "price": 1327.1,
+          "prev_close": 1339.0,
+          "change": -11.9,
+          "change_pct": -0.89,
+          "volume": 24614624,
+          "volume_change_pct": 32.9,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "ITC",
+          "name": "ITC Limited",
+          "price": 301.8,
+          "prev_close": 304.5,
+          "change": -2.7,
+          "change_pct": -0.89,
+          "volume": 9545265,
+          "volume_change_pct": 49.5,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "BRITANNIA",
+          "name": "Britannia Industries Limited",
+          "price": 4904.2,
+          "prev_close": 4944.0,
+          "change": -39.8,
+          "change_pct": -0.81,
+          "volume": 411266,
+          "volume_change_pct": 3.9,
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "key": "in500x",
+      "title": "NIFTY 500 EX-NIFTY 100",
+      "gainers": [
+        {
+          "symbol": "GODREJPROP",
+          "name": "Godrej Properties Limited",
+          "price": 1873.1,
+          "prev_close": 1791.0,
+          "change": 82.1,
+          "change_pct": 4.58,
+          "volume": 1565043,
+          "volume_change_pct": 114.8,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "SRF",
+          "name": "SRF Limited",
+          "price": 2722.4,
+          "prev_close": 2622.6,
+          "change": 99.8,
+          "change_pct": 3.81,
+          "volume": 1247038,
+          "volume_change_pct": 613.4,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "JINDALSTEL",
+          "name": "Jindal Steel Limited",
+          "price": 1151.9,
+          "prev_close": 1110.0,
+          "change": 41.9,
+          "change_pct": 3.77,
+          "volume": 1596987,
+          "volume_change_pct": 72.5,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "IPCALAB",
+          "name": "Ipca Laboratories Limited",
+          "price": 1845.4,
+          "prev_close": 1798.8,
+          "change": 46.6,
+          "change_pct": 2.59,
+          "volume": 212590,
+          "volume_change_pct": 47.7,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "CHOLAFIN",
+          "name": "Cholamandalam Investment and Finance Company Limited",
+          "price": 1759.5,
+          "prev_close": 1716.8,
+          "change": 42.7,
+          "change_pct": 2.49,
+          "volume": 3297473,
+          "volume_change_pct": 136.4,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "DLF",
+          "name": "DLF Limited",
+          "price": 803.55,
+          "prev_close": 786.0,
+          "change": 17.55,
+          "change_pct": 2.23,
+          "volume": 2316169,
+          "volume_change_pct": 51.0,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "PRESTIGE",
+          "name": "Prestige Estates Projects Limited",
+          "price": 1789.0,
+          "prev_close": 1752.8,
+          "change": 36.2,
+          "change_pct": 2.07,
+          "volume": 569235,
+          "volume_change_pct": -26.2,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "NATIONALUM",
+          "name": "National Aluminium Company Limited",
+          "price": 312.0,
+          "prev_close": 305.85,
+          "change": 6.15,
+          "change_pct": 2.01,
+          "volume": 5580656,
+          "volume_change_pct": 39.4,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "PIIND",
+          "name": "PI Industries Limited",
+          "price": 1654.0,
+          "prev_close": 1623.0,
+          "change": 31.0,
+          "change_pct": 1.91,
+          "volume": 1481188,
+          "volume_change_pct": 80.1,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "HINDPETRO",
+          "name": "Hindustan Petroleum Corporation Limited",
+          "price": 388.0,
+          "prev_close": 381.5,
+          "change": 6.5,
+          "change_pct": 1.7,
+          "volume": 5652382,
+          "volume_change_pct": 246.2,
+          "date": "2026-12-08"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "ADANIPOWER",
+          "name": "Adani Power Limited",
+          "price": 186.94,
+          "prev_close": 197.76,
+          "change": -10.82,
+          "change_pct": -5.47,
+          "volume": 1173446786,
+          "volume_change_pct": 13510.3,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "TATAELXSI",
+          "name": "Tata Elxsi Limited",
+          "price": 3927.0,
+          "prev_close": 4071.0,
+          "change": -144.0,
+          "change_pct": -3.54,
+          "volume": 1152029,
+          "volume_change_pct": -65.9,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "SUNTV",
+          "name": "Sun TV Network Limited",
+          "price": 635.25,
+          "prev_close": 658.2,
+          "change": -22.95,
+          "change_pct": -3.49,
+          "volume": 394164,
+          "volume_change_pct": 79.1,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "ADANIENT",
+          "name": "Adani Enterprises Limited",
+          "price": 2566.8,
+          "prev_close": 2613.9,
+          "change": -47.1,
+          "change_pct": -1.8,
+          "volume": 2315349,
+          "volume_change_pct": 180.2,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "QUESS",
+          "name": "Quess Corp Limited",
+          "price": 336.2,
+          "prev_close": 342.35,
+          "change": -6.15,
+          "change_pct": -1.8,
+          "volume": 257939,
+          "volume_change_pct": 19.7,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "name": "Balrampur Chini Mills Limited",
+          "price": 678.7,
+          "prev_close": 690.55,
+          "change": -11.85,
+          "change_pct": -1.72,
+          "volume": 454833,
+          "volume_change_pct": -54.5,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "PVRINOX",
+          "name": "PVR INOX Limited",
+          "price": 1669.9,
+          "prev_close": 1695.6,
+          "change": -25.7,
+          "change_pct": -1.52,
+          "volume": 462280,
+          "volume_change_pct": -34.2,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare Institute Limited",
+          "price": 1072.2,
+          "prev_close": 1088.7,
+          "change": -16.5,
+          "change_pct": -1.52,
+          "volume": 1881372,
+          "volume_change_pct": 56.6,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "WHIRLPOOL",
+          "name": "Whirlpool of India Limited",
+          "price": 808.7,
+          "prev_close": 820.25,
+          "change": -11.55,
+          "change_pct": -1.41,
+          "volume": 67440,
+          "volume_change_pct": -60.3,
+          "date": "2026-12-08"
+        },
+        {
+          "symbol": "RBLBANK",
+          "name": "RBL Bank Limited",
+          "price": 411.0,
+          "prev_close": 416.8,
+          "change": -5.8,
+          "change_pct": -1.39,
+          "volume": 2541709,
+          "volume_change_pct": -63.9,
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "key": "inmicro",
+      "title": "NIFTY MICROCAP 250",
+      "gainers": [],
+      "losers": []
+    }
+  ],
+  "corporate_actions": []
+}
