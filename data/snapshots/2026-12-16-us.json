@@ -1,0 +1,894 @@
+{
+  "session": "2026-12-16",
+  "market": "us",
+  "universe": "us",
+  "recorded_at": "2026-12-16T22:12:04+00:00",
+  "recorded_by": "auto-refresh",
+  "status": "finalized",
+  "finalized": true,
+  "gap_downs": [
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "price": 338.88,
+      "prev_close": 337.76,
+      "open": 326.94,
+      "gap_pct": -3.2,
+      "move_from_open_pct": 3.65,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "price": 53.63,
+      "prev_close": 56.76,
+      "open": 55.19,
+      "gap_pct": -2.77,
+      "move_from_open_pct": -2.83,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "VICI",
+      "name": "VICI Properties Inc.",
+      "price": 23.28,
+      "prev_close": 23.89,
+      "open": 23.23,
+      "gap_pct": -2.76,
+      "move_from_open_pct": 0.22,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics Corporation",
+      "price": 358.98,
+      "prev_close": 363.65,
+      "open": 354.17,
+      "gap_pct": -2.61,
+      "move_from_open_pct": 1.36,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "price": 86.57,
+      "prev_close": 90.3,
+      "open": 87.97,
+      "gap_pct": -2.58,
+      "move_from_open_pct": -1.59,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "DPZ",
+      "name": "Domino's Pizza, Inc.",
+      "price": 362.06,
+      "prev_close": 360.07,
+      "open": 351.07,
+      "gap_pct": -2.5,
+      "move_from_open_pct": 3.13,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "TXT",
+      "name": "Textron Inc.",
+      "price": 76.49,
+      "prev_close": 78.51,
+      "open": 76.58,
+      "gap_pct": -2.46,
+      "move_from_open_pct": -0.12,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "OMC",
+      "name": "Omnicom Group Inc.",
+      "price": 85.09,
+      "prev_close": 87.65,
+      "open": 85.5,
+      "gap_pct": -2.45,
+      "move_from_open_pct": -0.48,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "DIS",
+      "name": "The Walt Disney Company",
+      "price": 126.24,
+      "prev_close": 129.72,
+      "open": 126.66,
+      "gap_pct": -2.36,
+      "move_from_open_pct": -0.33,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "IT",
+      "name": "Gartner, Inc.",
+      "price": 172.58,
+      "prev_close": 168.97,
+      "open": 165.0,
+      "gap_pct": -2.35,
+      "move_from_open_pct": 4.59,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "BF-B",
+      "name": "Brown-Forman Corporation",
+      "price": 27.61,
+      "prev_close": 28.02,
+      "open": 27.38,
+      "gap_pct": -2.28,
+      "move_from_open_pct": 0.84,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "CPT",
+      "name": "Camden Property Trust",
+      "price": 96.78,
+      "prev_close": 97.49,
+      "open": 95.36,
+      "gap_pct": -2.18,
+      "move_from_open_pct": 1.49,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "NEM",
+      "name": "Newmont Corporation",
+      "price": 102.86,
+      "prev_close": 103.05,
+      "open": 100.8,
+      "gap_pct": -2.18,
+      "move_from_open_pct": 2.04,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "ROL",
+      "name": "Rollins, Inc.",
+      "price": 36.2,
+      "prev_close": 36.51,
+      "open": 35.72,
+      "gap_pct": -2.16,
+      "move_from_open_pct": 1.34,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer Inc.",
+      "price": 25.5,
+      "prev_close": 26.59,
+      "open": 26.02,
+      "gap_pct": -2.14,
+      "move_from_open_pct": -2.0,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "PLD",
+      "name": "Prologis, Inc.",
+      "price": 125.66,
+      "prev_close": 127.22,
+      "open": 124.57,
+      "gap_pct": -2.08,
+      "move_from_open_pct": 0.88,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "ERIE",
+      "name": "Erie Indemnity Company",
+      "price": 249.93,
+      "prev_close": 251.85,
+      "open": 246.64,
+      "gap_pct": -2.07,
+      "move_from_open_pct": 1.33,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "TRI",
+      "name": "Thomson Reuters Corporation",
+      "price": 98.95,
+      "prev_close": 99.74,
+      "open": 97.75,
+      "gap_pct": -2.0,
+      "move_from_open_pct": 1.23,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "DECK",
+      "name": "Deckers Outdoor Corporation",
+      "price": 73.81,
+      "prev_close": 73.0,
+      "open": 71.55,
+      "gap_pct": -1.99,
+      "move_from_open_pct": 3.16,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "CSGP",
+      "name": "CoStar Group, Inc.",
+      "price": 29.84,
+      "prev_close": 30.09,
+      "open": 29.49,
+      "gap_pct": -1.98,
+      "move_from_open_pct": 1.17,
+      "date": "2026-12-16"
+    }
+  ],
+  "top_gainers": [
+    {
+      "symbol": "JBL",
+      "name": "Jabil Inc.",
+      "price": 287.42,
+      "prev_close": 237.56,
+      "change": 49.86,
+      "change_pct": 20.99,
+      "volume": 4687558,
+      "volume_change_pct": 113.8,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "price": 47.16,
+      "prev_close": 41.24,
+      "change": 5.92,
+      "change_pct": 14.35,
+      "volume": 68934023,
+      "volume_change_pct": 28.4,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena Corporation",
+      "price": 279.42,
+      "prev_close": 245.79,
+      "change": 33.63,
+      "change_pct": 13.68,
+      "volume": 3526110,
+      "volume_change_pct": 29.0,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "P",
+      "name": "Everpure, Inc.",
+      "price": 121.16,
+      "prev_close": 108.29,
+      "change": 12.87,
+      "change_pct": 11.88,
+      "volume": 3014043,
+      "volume_change_pct": 20.7,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 92.01,
+      "prev_close": 82.25,
+      "change": 9.76,
+      "change_pct": 11.87,
+      "volume": 104734084,
+      "volume_change_pct": 8.2,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings plc",
+      "price": 567.56,
+      "prev_close": 510.69,
+      "change": 56.87,
+      "change_pct": 11.14,
+      "volume": 4169072,
+      "volume_change_pct": 4.9,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital Corporation",
+      "price": 347.8,
+      "prev_close": 313.16,
+      "change": 34.64,
+      "change_pct": 11.06,
+      "volume": 7927377,
+      "volume_change_pct": -1.4,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "price": 207.41,
+      "prev_close": 187.8,
+      "change": 19.61,
+      "change_pct": 10.44,
+      "volume": 4748827,
+      "volume_change_pct": 59.7,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 454.45,
+      "prev_close": 415.79,
+      "change": 38.66,
+      "change_pct": 9.3,
+      "volume": 30016085,
+      "volume_change_pct": 25.6,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "SMCI",
+      "name": "Super Micro Computer, Inc.",
+      "price": 23.04,
+      "prev_close": 21.09,
+      "change": 1.95,
+      "change_pct": 9.25,
+      "volume": 32840854,
+      "volume_change_pct": 46.2,
+      "date": "2026-12-16"
+    }
+  ],
+  "top_losers": [
+    {
+      "symbol": "LVS",
+      "name": "Las Vegas Sands Corp.",
+      "price": 34.24,
+      "prev_close": 36.46,
+      "change": -2.22,
+      "change_pct": -6.09,
+      "volume": 10867438,
+      "volume_change_pct": 47.7,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "price": 53.79,
+      "prev_close": 57.02,
+      "change": -3.23,
+      "change_pct": -5.66,
+      "volume": 44635279,
+      "volume_change_pct": 144.2,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "MSTR",
+      "name": "Strategy Inc",
+      "price": 53.63,
+      "prev_close": 56.76,
+      "change": -3.13,
+      "change_pct": -5.51,
+      "volume": 44275167,
+      "volume_change_pct": 49.2,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "CMG",
+      "name": "Chipotle Mexican Grill, Inc.",
+      "price": 35.46,
+      "prev_close": 37.1,
+      "change": -1.64,
+      "change_pct": -4.42,
+      "volume": 17786071,
+      "volume_change_pct": 1.6,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "price": 86.57,
+      "prev_close": 90.3,
+      "change": -3.73,
+      "change_pct": -4.13,
+      "volume": 10422519,
+      "volume_change_pct": 1.2,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer Inc.",
+      "price": 25.5,
+      "prev_close": 26.59,
+      "change": -1.09,
+      "change_pct": -4.1,
+      "volume": 61642635,
+      "volume_change_pct": -38.3,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "HSY",
+      "name": "The Hershey Company",
+      "price": 167.28,
+      "prev_close": 173.42,
+      "change": -6.14,
+      "change_pct": -3.54,
+      "volume": 1810371,
+      "volume_change_pct": -20.0,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "LYB",
+      "name": "LyondellBasell Industries N.V.",
+      "price": 44.88,
+      "prev_close": 46.42,
+      "change": -1.54,
+      "change_pct": -3.32,
+      "volume": 13633862,
+      "volume_change_pct": 79.9,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "UAL",
+      "name": "United Airlines Holdings, Inc.",
+      "price": 104.75,
+      "prev_close": 108.03,
+      "change": -3.28,
+      "change_pct": -3.04,
+      "volume": 2980196,
+      "volume_change_pct": -12.7,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "ACN",
+      "name": "Accenture plc",
+      "price": 220.9,
+      "prev_close": 227.78,
+      "change": -6.88,
+      "change_pct": -3.02,
+      "volume": 12548988,
+      "volume_change_pct": 140.8,
+      "date": "2026-12-16"
+    }
+  ],
+  "universes": [
+    {
+      "key": "usmega",
+      "title": "MEGA CAP ($200B+)",
+      "gainers": [
+        {
+          "symbol": "SNDK",
+          "name": "Sandisk Corporation",
+          "price": 92.01,
+          "prev_close": 82.25,
+          "change": 9.76,
+          "change_pct": 11.87,
+          "volume": 104734084,
+          "volume_change_pct": 8.2,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "price": 454.45,
+          "prev_close": 415.79,
+          "change": 38.66,
+          "change_pct": 9.3,
+          "volume": 30016085,
+          "volume_change_pct": 25.6,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "ARM",
+          "name": "Arm Holdings plc",
+          "price": 170.79,
+          "prev_close": 156.44,
+          "change": 14.35,
+          "change_pct": 9.17,
+          "volume": 7488253,
+          "volume_change_pct": 66.9,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "GEV",
+          "name": "GE Vernova Inc.",
+          "price": 767.07,
+          "prev_close": 706.16,
+          "change": 60.91,
+          "change_pct": 8.63,
+          "volume": 3936471,
+          "volume_change_pct": 30.7,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "DELL",
+          "name": "Dell Technologies Inc.",
+          "price": 322.7,
+          "prev_close": 298.3,
+          "change": 24.4,
+          "change_pct": 8.18,
+          "volume": 6962285,
+          "volume_change_pct": 14.8,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "LRCX",
+          "name": "Lam Research Corporation",
+          "price": 184.87,
+          "prev_close": 171.27,
+          "change": 13.6,
+          "change_pct": 7.94,
+          "volume": 13967989,
+          "volume_change_pct": 40.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.",
+          "price": 801.79,
+          "prev_close": 743.26,
+          "change": 58.53,
+          "change_pct": 7.87,
+          "volume": 42403404,
+          "volume_change_pct": -0.0,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "ANET",
+          "name": "Arista Networks, Inc.",
+          "price": 204.11,
+          "prev_close": 190.48,
+          "change": 13.63,
+          "change_pct": 7.16,
+          "volume": 7978018,
+          "volume_change_pct": -9.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "MRVL",
+          "name": "Marvell Technology, Inc.",
+          "price": 159.15,
+          "prev_close": 149.16,
+          "change": 9.99,
+          "change_pct": 6.7,
+          "volume": 23762103,
+          "volume_change_pct": 20.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "KLAC",
+          "name": "KLA Corporation",
+          "price": 140.91,
+          "prev_close": 132.71,
+          "change": 8.2,
+          "change_pct": 6.18,
+          "volume": 10599752,
+          "volume_change_pct": -5.5,
+          "date": "2026-12-16"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "GE",
+          "name": "GE Aerospace",
+          "price": 320.2,
+          "prev_close": 329.15,
+          "change": -8.95,
+          "change_pct": -2.72,
+          "volume": 7347433,
+          "volume_change_pct": 29.0,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "PM",
+          "name": "Philip Morris International Inc.",
+          "price": 177.11,
+          "prev_close": 180.5,
+          "change": -3.39,
+          "change_pct": -1.88,
+          "volume": 11504668,
+          "volume_change_pct": 41.1,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "RTX",
+          "name": "RTX Corporation",
+          "price": 196.61,
+          "prev_close": 199.65,
+          "change": -3.04,
+          "change_pct": -1.52,
+          "volume": 4730827,
+          "volume_change_pct": 1.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "SPCX",
+          "name": "Space Exploration Technologies Corp.",
+          "price": 147.21,
+          "prev_close": 149.25,
+          "change": -2.04,
+          "change_pct": -1.37,
+          "volume": 117479173,
+          "volume_change_pct": 11.0,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "MRK",
+          "name": "Merck & Co., Inc.",
+          "price": 134.27,
+          "prev_close": 135.94,
+          "change": -1.67,
+          "change_pct": -1.23,
+          "volume": 14714767,
+          "volume_change_pct": 6.3,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Company",
+          "price": 1331.11,
+          "prev_close": 1347.48,
+          "change": -16.37,
+          "change_pct": -1.21,
+          "volume": 3190265,
+          "volume_change_pct": 27.7,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "price": 253.5,
+          "prev_close": 255.67,
+          "change": -2.17,
+          "change_pct": -0.85,
+          "volume": 10666903,
+          "volume_change_pct": 29.2,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "WMT",
+          "name": "Walmart Inc.",
+          "price": 119.43,
+          "prev_close": 120.36,
+          "change": -0.93,
+          "change_pct": -0.77,
+          "volume": 22182621,
+          "volume_change_pct": 5.3,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla, Inc.",
+          "price": 363.56,
+          "prev_close": 366.18,
+          "change": -2.62,
+          "change_pct": -0.72,
+          "volume": 27153540,
+          "volume_change_pct": -13.0,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "HD",
+          "name": "The Home Depot, Inc.",
+          "price": 328.54,
+          "prev_close": 330.34,
+          "change": -1.8,
+          "change_pct": -0.54,
+          "volume": 7575297,
+          "volume_change_pct": 94.0,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "key": "uslarge",
+      "title": "LARGE CAP ($10B-$200B)",
+      "gainers": [
+        {
+          "symbol": "JBL",
+          "name": "Jabil Inc.",
+          "price": 287.42,
+          "prev_close": 237.56,
+          "change": 49.86,
+          "change_pct": 20.99,
+          "volume": 4687558,
+          "volume_change_pct": 113.8,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave, Inc.",
+          "price": 47.16,
+          "prev_close": 41.24,
+          "change": 5.92,
+          "change_pct": 14.35,
+          "volume": 68934023,
+          "volume_change_pct": 28.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "CIEN",
+          "name": "Ciena Corporation",
+          "price": 279.42,
+          "prev_close": 245.79,
+          "change": 33.63,
+          "change_pct": 13.68,
+          "volume": 3526110,
+          "volume_change_pct": 29.0,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "P",
+          "name": "Everpure, Inc.",
+          "price": 121.16,
+          "prev_close": 108.29,
+          "change": 12.87,
+          "change_pct": 11.88,
+          "volume": 3014043,
+          "volume_change_pct": 20.7,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "STX",
+          "name": "Seagate Technology Holdings plc",
+          "price": 567.56,
+          "prev_close": 510.69,
+          "change": 56.87,
+          "change_pct": 11.14,
+          "volume": 4169072,
+          "volume_change_pct": 4.9,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "WDC",
+          "name": "Western Digital Corporation",
+          "price": 347.8,
+          "prev_close": 313.16,
+          "change": 34.64,
+          "change_pct": 11.06,
+          "volume": 7927377,
+          "volume_change_pct": -1.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "ALAB",
+          "name": "Astera Labs, Inc.",
+          "price": 207.41,
+          "prev_close": 187.8,
+          "change": 19.61,
+          "change_pct": 10.44,
+          "volume": 4748827,
+          "volume_change_pct": 59.7,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "SMCI",
+          "name": "Super Micro Computer, Inc.",
+          "price": 23.04,
+          "prev_close": 21.09,
+          "change": 1.95,
+          "change_pct": 9.25,
+          "volume": 32840854,
+          "volume_change_pct": 46.2,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "NBIS",
+          "name": "Nebius Group N.V.",
+          "price": 93.4,
+          "prev_close": 85.57,
+          "change": 7.83,
+          "change_pct": 9.15,
+          "volume": 25786742,
+          "volume_change_pct": 56.4,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "FLEX",
+          "name": "Flex Ltd.",
+          "price": 81.51,
+          "prev_close": 74.68,
+          "change": 6.83,
+          "change_pct": 9.15,
+          "volume": 7835314,
+          "volume_change_pct": 18.4,
+          "date": "2026-12-16"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "LVS",
+          "name": "Las Vegas Sands Corp.",
+          "price": 34.24,
+          "prev_close": 36.46,
+          "change": -2.22,
+          "change_pct": -6.09,
+          "volume": 10867438,
+          "volume_change_pct": 47.7,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "RKLB",
+          "name": "Rocket Lab Corporation",
+          "price": 53.79,
+          "prev_close": 57.02,
+          "change": -3.23,
+          "change_pct": -5.66,
+          "volume": 44635279,
+          "volume_change_pct": 144.2,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "MSTR",
+          "name": "Strategy Inc",
+          "price": 53.63,
+          "prev_close": 56.76,
+          "change": -3.13,
+          "change_pct": -5.51,
+          "volume": 44275167,
+          "volume_change_pct": 49.2,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "CMG",
+          "name": "Chipotle Mexican Grill, Inc.",
+          "price": 35.46,
+          "prev_close": 37.1,
+          "change": -1.64,
+          "change_pct": -4.42,
+          "volume": 17786071,
+          "volume_change_pct": 1.6,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "COIN",
+          "name": "Coinbase Global, Inc.",
+          "price": 86.57,
+          "prev_close": 90.3,
+          "change": -3.73,
+          "change_pct": -4.13,
+          "volume": 10422519,
+          "volume_change_pct": 1.2,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "PFE",
+          "name": "Pfizer Inc.",
+          "price": 25.5,
+          "prev_close": 26.59,
+          "change": -1.09,
+          "change_pct": -4.1,
+          "volume": 61642635,
+          "volume_change_pct": -38.3,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "HSY",
+          "name": "The Hershey Company",
+          "price": 167.28,
+          "prev_close": 173.42,
+          "change": -6.14,
+          "change_pct": -3.54,
+          "volume": 1810371,
+          "volume_change_pct": -20.0,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "LYB",
+          "name": "LyondellBasell Industries N.V.",
+          "price": 44.88,
+          "prev_close": 46.42,
+          "change": -1.54,
+          "change_pct": -3.32,
+          "volume": 13633862,
+          "volume_change_pct": 79.9,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "UAL",
+          "name": "United Airlines Holdings, Inc.",
+          "price": 104.75,
+          "prev_close": 108.03,
+          "change": -3.28,
+          "change_pct": -3.04,
+          "volume": 2980196,
+          "volume_change_pct": -12.7,
+          "date": "2026-12-16"
+        },
+        {
+          "symbol": "ACN",
+          "name": "Accenture plc",
+          "price": 220.9,
+          "prev_close": 227.78,
+          "change": -6.88,
+          "change_pct": -3.02,
+          "volume": 12548988,
+          "volume_change_pct": 140.8,
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "corporate_actions": []
+}
