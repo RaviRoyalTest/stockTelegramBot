@@ -1,9 +1,10 @@
 {
-  "recorded_at": "2026-12-25T10:05:22+00:00",
+  "recorded_at": "2026-12-25T14:40:32+00:00",
   "recorded_by": "telegram",
   "mode": "live",
   "markets": [
-    "in"
+    "in",
+    "us"
   ],
   "target_date": null,
   "report": {
@@ -18,6 +19,17 @@
         "captured_at": "2026-12-25T10:05:18.571555+00:00",
         "mode": "live",
         "finalized": false
+      },
+      {
+        "market": "us",
+        "closed": true,
+        "reason": "No regular session today (exchange holiday). Last completed session: 24-Dec-2026.",
+        "next_session": "Mon 28-Dec-2026 09:30 ET",
+        "label": "U.S.",
+        "session_date": "2026-12-25",
+        "captured_at": "2026-12-25T14:40:32.490600+00:00",
+        "mode": "live",
+        "finalized": false
       }
     ],
     "total_verified": 0,
@@ -28,7 +40,8 @@
     "session_date": "2026-12-25",
     "target_date": null,
     "markets": [
-      "in"
+      "in",
+      "us"
     ],
     "finalized": false
   },
