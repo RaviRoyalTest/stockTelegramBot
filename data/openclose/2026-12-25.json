@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-25T14:40:32+00:00",
+  "recorded_at": "2026-12-25T21:05:20+00:00",
   "recorded_by": "telegram",
   "mode": "live",
   "markets": [
@@ -27,7 +27,7 @@
         "next_session": "Mon 28-Dec-2026 09:30 ET",
         "label": "U.S.",
         "session_date": "2026-12-25",
-        "captured_at": "2026-12-25T14:40:32.490600+00:00",
+        "captured_at": "2026-12-25T21:05:20.081397+00:00",
         "mode": "live",
         "finalized": false
       }
