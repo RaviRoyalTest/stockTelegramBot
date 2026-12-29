@@ -1,9 +1,10 @@
 {
-  "recorded_at": "2026-12-29T10:09:50+00:00",
+  "recorded_at": "2026-12-29T14:41:25+00:00",
   "recorded_by": "telegram",
   "mode": "live",
   "markets": [
-    "in"
+    "in",
+    "us"
   ],
   "target_date": null,
   "report": {
@@ -3402,20 +3403,630 @@
         "captured_at": "2026-12-29T10:08:28.214972+00:00",
         "mode": "live",
         "finalized": true
+      },
+      {
+        "market": "us",
+        "snapshot": {
+          "market": "us",
+          "mode": "live",
+          "date": "29-Dec-2026",
+          "time_local": "09:41",
+          "tz_label": "ET",
+          "state": "OPEN",
+          "time_ist": "20:11"
+        },
+        "universes": [
+          {
+            "key": "usmega",
+            "title": "MEGA CAP ($200B+)",
+            "unavailable": false,
+            "gainers": [
+              {
+                "symbol": "CRWD",
+                "name": "CrowdStrike Holdings, Inc.",
+                "session_date": "2026-12-29",
+                "price": 264.3699951171875,
+                "prev_close": 259.2799987792969,
+                "change": 5.089996337890625,
+                "change_pct": 1.9631272608201868,
+                "volume": 893604,
+                "volume_change_pct": -81.55958645452857,
+                "wk52_high": 286.99,
+                "wk52_low": 85.68
+              },
+              {
+                "symbol": "DELL",
+                "name": "Dell Technologies Inc.",
+                "session_date": "2026-12-29",
+                "price": 362.5899963378906,
+                "prev_close": 357.6300048828125,
+                "change": 4.959991455078125,
+                "change_pct": 1.386905848882396,
+                "volume": 365147,
+                "volume_change_pct": -91.51688969426634,
+                "wk52_high": 595.51,
+                "wk52_low": 110.22
+              },
+              {
+                "symbol": "CSCO",
+                "name": "Cisco Systems, Inc.",
+                "session_date": "2026-12-29",
+                "price": 133.6999969482422,
+                "prev_close": 132.1999969482422,
+                "change": 1.5,
+                "change_pct": 1.1346445042561288,
+                "volume": 717298,
+                "volume_change_pct": -97.09067089567675,
+                "wk52_high": 133.97,
+                "wk52_low": 72.8
+              },
+              {
+                "symbol": "PANW",
+                "name": "Palo Alto Networks, Inc.",
+                "session_date": "2026-12-29",
+                "price": 505.0450134277344,
+                "prev_close": 500.1099853515625,
+                "change": 4.935028076171875,
+                "change_pct": 0.9867885506630499,
+                "volume": 490362,
+                "volume_change_pct": -86.07361335946153,
+                "wk52_high": 506.91,
+                "wk52_low": 139.57
+              },
+              {
+                "symbol": "ANET",
+                "name": "Arista Networks, Inc.",
+                "session_date": "2026-12-29",
+                "price": 236.9550018310547,
+                "prev_close": 234.69000244140625,
+                "change": 2.2649993896484375,
+                "change_pct": 0.9651026315933194,
+                "volume": 253180,
+                "volume_change_pct": -95.37325706767055,
+                "wk52_high": 237.456,
+                "wk52_low": 115.42
+              },
+              {
+                "symbol": "TSLA",
+                "name": "Tesla, Inc.",
+                "session_date": "2026-12-29",
+                "price": 388.7149963378906,
+                "prev_close": 385.8299865722656,
+                "change": 2.885009765625,
+                "change_pct": 0.7477411984629765,
+                "volume": 2206301,
+                "volume_change_pct": -89.91746334954118,
+                "wk52_high": 463.12,
+                "wk52_low": 297.38
+              },
+              {
+                "symbol": "IBM",
+                "name": "International Business Machines Corporation",
+                "session_date": "2026-12-29",
+                "price": 283.7049865722656,
+                "prev_close": 281.7900085449219,
+                "change": 1.91497802734375,
+                "change_pct": 0.679576269304975,
+                "volume": 142727,
+                "volume_change_pct": -93.7583854462763,
+                "wk52_high": 332.46,
+                "wk52_low": 199.19
+              },
+              {
+                "symbol": "XOM",
+                "name": "ExxonMobil Holdings Corporation",
+                "session_date": "2026-12-29",
+                "price": 162.13999938964844,
+                "prev_close": 161.39999389648438,
+                "change": 0.7400054931640625,
+                "change_pct": 0.4584916487906889,
+                "volume": 427925,
+                "volume_change_pct": -95.83373899836435,
+                "wk52_high": 188.5,
+                "wk52_low": 118.27
+              },
+              {
+                "symbol": "CVX",
+                "name": "Chevron Corporation",
+                "session_date": "2026-12-29",
+                "price": 214.1199951171875,
+                "prev_close": 213.2100067138672,
+                "change": 0.9099884033203125,
+                "change_pct": 0.42680379656923806,
+                "volume": 212286,
+                "volume_change_pct": -96.55469358608154,
+                "wk52_high": 236.48,
+                "wk52_low": 151.25
+              },
+              {
+                "symbol": "PLTR",
+                "name": "Palantir Technologies Inc.",
+                "session_date": "2026-12-29",
+                "price": 207.672607421875,
+                "prev_close": 206.82000732421875,
+                "change": 0.85260009765625,
+                "change_pct": 0.4122425623550445,
+                "volume": 1009227,
+                "volume_change_pct": -92.24208624798217,
+                "wk52_high": 212.94,
+                "wk52_low": 106.37
+              }
+            ],
+            "losers": [
+              {
+                "symbol": "INTC",
+                "name": "Intel Corporation",
+                "session_date": "2026-12-29",
+                "price": 57.94499969482422,
+                "prev_close": 58.439998626708984,
+                "change": -0.4949989318847656,
+                "change_pct": -0.8470207794606878,
+                "volume": 6248929,
+                "volume_change_pct": -91.143268368112,
+                "wk52_high": 142.35,
+                "wk52_low": 36.82
+              },
+              {
+                "symbol": "TXN",
+                "name": "Texas Instruments Incorporated",
+                "session_date": "2026-12-29",
+                "price": 292.7300109863281,
+                "prev_close": 295.19000244140625,
+                "change": -2.459991455078125,
+                "change_pct": -0.8333586621269198,
+                "volume": 115445,
+                "volume_change_pct": -96.29497095542219,
+                "wk52_high": 334.03,
+                "wk52_low": 173.44
+              },
+              {
+                "symbol": "ASML",
+                "name": "ASML Holding N.V.",
+                "session_date": "2026-12-29",
+                "price": 1390.5250244140625,
+                "prev_close": 1402.1099853515625,
+                "change": -11.5849609375,
+                "change_pct": -0.8262519387589419,
+                "volume": 80001,
+                "volume_change_pct": -94.90277158330679,
+                "wk52_high": 1999.96,
+                "wk52_low": 1068.92
+              },
+              {
+                "symbol": "ARM",
+                "name": "Arm Holdings plc",
+                "session_date": "2026-12-29",
+                "price": 185.66050720214844,
+                "prev_close": 187.1199951171875,
+                "change": -1.4594879150390625,
+                "change_pct": -0.7799743229605314,
+                "volume": 183533,
+                "volume_change_pct": -92.3775645817759,
+                "wk52_high": 452.7,
+                "wk52_low": 100.02
+              },
+              {
+                "symbol": "MRVL",
+                "name": "Marvell Technology, Inc.",
+                "session_date": "2026-12-29",
+                "price": 160.7698974609375,
+                "prev_close": 161.91000366210938,
+                "change": -1.140106201171875,
+                "change_pct": -0.7041604443114998,
+                "volume": 993550,
+                "volume_change_pct": -90.52064649085982,
+                "wk52_high": 329.88,
+                "wk52_low": 70.69
+              },
+              {
+                "symbol": "KLAC",
+                "name": "KLA Corporation",
+                "session_date": "2026-12-29",
+                "price": 140.77499389648438,
+                "prev_close": 141.75999450683594,
+                "change": -0.9850006103515625,
+                "change_pct": -0.6948368005926129,
+                "volume": 207194,
+                "volume_change_pct": -96.68117892039085,
+                "wk52_high": 307.37,
+                "wk52_low": 121.409
+              },
+              {
+                "symbol": "LRCX",
+                "name": "Lam Research Corporation",
+                "session_date": "2026-12-29",
+                "price": 184.74000549316406,
+                "prev_close": 185.92999267578125,
+                "change": -1.1899871826171875,
+                "change_pct": -0.6400189477188056,
+                "volume": 384723,
+                "volume_change_pct": -95.92303290414878,
+                "wk52_high": 438.5,
+                "wk52_low": 170.76
+              },
+              {
+                "symbol": "GE",
+                "name": "GE Aerospace",
+                "session_date": "2026-12-29",
+                "price": 357.0400085449219,
+                "prev_close": 359.2300109863281,
+                "change": -2.19000244140625,
+                "change_pct": -0.6096379407147025,
+                "volume": 71224,
+                "volume_change_pct": -97.59264517001284,
+                "wk52_high": 388.84,
+                "wk52_low": 268.91
+              },
+              {
+                "symbol": "KO",
+                "name": "The Coca-Cola Company",
+                "session_date": "2026-12-29",
+                "price": 94.33999633789062,
+                "prev_close": 94.86000061035156,
+                "change": -0.5200042724609375,
+                "change_pct": -0.5481807601888126,
+                "volume": 540822,
+                "volume_change_pct": -94.22408526817182,
+                "wk52_high": 100.56,
+                "wk52_low": 67.27
+              },
+              {
+                "symbol": "PG",
+                "name": "The Procter & Gamble Company",
+                "session_date": "2026-12-29",
+                "price": 174.4550018310547,
+                "prev_close": 175.35000610351562,
+                "change": -0.8950042724609375,
+                "change_pct": -0.5104101746837597,
+                "volume": 206823,
+                "volume_change_pct": -96.55742534704885,
+                "wk52_high": 178.24,
+                "wk52_low": 137.62
+              }
+            ],
+            "verified": 20,
+            "target": 20
+          },
+          {
+            "key": "uslarge",
+            "title": "LARGE CAP ($10B-$200B)",
+            "unavailable": false,
+            "gainers": [
+              {
+                "symbol": "RKLB",
+                "name": "Rocket Lab Corporation",
+                "session_date": "2026-12-29",
+                "price": 56.33000183105469,
+                "prev_close": 54.20500183105469,
+                "change": 2.125,
+                "change_pct": 3.9203024226863183,
+                "volume": 1972421,
+                "volume_change_pct": -84.45321194923937,
+                "wk52_high": 151.0,
+                "wk52_low": 42.12
+              },
+              {
+                "symbol": "MRNA",
+                "name": "Moderna, Inc.",
+                "session_date": "2026-12-29",
+                "price": 243.76060485839844,
+                "prev_close": 234.82000732421875,
+                "change": 8.940597534179688,
+                "change_pct": 3.8074257964890097,
+                "volume": 830348,
+                "volume_change_pct": -90.56990676070095,
+                "wk52_high": 282.5,
+                "wk52_low": 29.06
+              },
+              {
+                "symbol": "OKTA",
+                "name": "Okta, Inc.",
+                "session_date": "2026-12-29",
+                "price": 238.1699981689453,
+                "prev_close": 230.97000122070312,
+                "change": 7.1999969482421875,
+                "change_pct": 3.117286621721164,
+                "volume": 237964,
+                "volume_change_pct": -80.88181891218767,
+                "wk52_high": 244.99,
+                "wk52_low": 62.66
+              },
+              {
+                "symbol": "CRWV",
+                "name": "CoreWeave, Inc.",
+                "session_date": "2026-12-29",
+                "price": 59.53990173339844,
+                "prev_close": 57.790000915527344,
+                "change": 1.7499008178710938,
+                "change_pct": 3.028033898855538,
+                "volume": 5582891,
+                "volume_change_pct": -83.34817401990026,
+                "wk52_high": 138.25,
+                "wk52_low": 37.4
+              },
+              {
+                "symbol": "AKAM",
+                "name": "Akamai Technologies, Inc.",
+                "session_date": "2026-12-29",
+                "price": 120.4800033569336,
+                "prev_close": 117.29000091552734,
+                "change": 3.19000244140625,
+                "change_pct": 2.7197565150534024,
+                "volume": 201437,
+                "volume_change_pct": -91.22928549658205,
+                "wk52_high": 165.45,
+                "wk52_low": 77.37
+              },
+              {
+                "symbol": "BE",
+                "name": "Bloom Energy Corporation",
+                "session_date": "2026-12-29",
+                "price": 219.0,
+                "prev_close": 214.13999938964844,
+                "change": 4.8600006103515625,
+                "change_pct": 2.269543580930119,
+                "volume": 730774,
+                "volume_change_pct": -87.35488224810092,
+                "wk52_high": 351.28,
+                "wk52_low": 84.14
+              },
+              {
+                "symbol": "NBIS",
+                "name": "Nebius Group N.V.",
+                "session_date": "2026-12-29",
+                "price": 95.56999969482422,
+                "prev_close": 93.86000061035156,
+                "change": 1.7099990844726562,
+                "change_pct": 1.8218613609129524,
+                "volume": 1745605,
+                "volume_change_pct": -86.16696119374598,
+                "wk52_high": 299.86,
+                "wk52_low": 73.52
+              },
+              {
+                "symbol": "TPR",
+                "name": "Tapestry, Inc.",
+                "session_date": "2026-12-29",
+                "price": 133.2100067138672,
+                "prev_close": 130.83999633789062,
+                "change": 2.3700103759765625,
+                "change_pct": 1.811380649886352,
+                "volume": 153304,
+                "volume_change_pct": -96.5212734575325,
+                "wk52_high": 164.8,
+                "wk52_low": 109.13
+              },
+              {
+                "symbol": "FTNT",
+                "name": "Fortinet, Inc.",
+                "session_date": "2026-12-29",
+                "price": 205.97500610351562,
+                "prev_close": 202.7899932861328,
+                "change": 3.1850128173828125,
+                "change_pct": 1.570596638310856,
+                "volume": 270874,
+                "volume_change_pct": -90.11120035046729,
+                "wk52_high": 206.6,
+                "wk52_low": 73.55
+              },
+              {
+                "symbol": "DDOG",
+                "name": "Datadog, Inc.",
+                "session_date": "2026-12-29",
+                "price": 197.4600067138672,
+                "prev_close": 194.52999877929688,
+                "change": 2.9300079345703125,
+                "change_pct": 1.506198505606603,
+                "volume": 66036,
+                "volume_change_pct": -96.31598326359833,
+                "wk52_high": 300.68,
+                "wk52_low": 98.01
+              }
+            ],
+            "losers": [
+              {
+                "symbol": "ALAB",
+                "name": "Astera Labs, Inc.",
+                "session_date": "2026-12-29",
+                "price": 203.01010131835938,
+                "prev_close": 208.85000610351562,
+                "change": -5.83990478515625,
+                "change_pct": -2.7962195903703857,
+                "volume": 240971,
+                "volume_change_pct": -88.72755765542405,
+                "wk52_high": 499.476,
+                "wk52_low": 97.89
+              },
+              {
+                "symbol": "MKC",
+                "name": "McCormick & Company, Incorporated",
+                "session_date": "2026-12-29",
+                "price": 47.2599983215332,
+                "prev_close": 48.18000030517578,
+                "change": -0.9200019836425781,
+                "change_pct": -1.9095101241494723,
+                "volume": 60606,
+                "volume_change_pct": -98.22639079921571,
+                "wk52_high": 72.41,
+                "wk52_low": 43.25
+              },
+              {
+                "symbol": "RDDT",
+                "name": "Reddit, Inc.",
+                "session_date": "2026-12-29",
+                "price": 109.94000244140625,
+                "prev_close": 112.08000183105469,
+                "change": -2.1399993896484375,
+                "change_pct": -1.9093498881934303,
+                "volume": 174133,
+                "volume_change_pct": -96.00383247274814,
+                "wk52_high": 263.5,
+                "wk52_low": 84.595
+              },
+              {
+                "symbol": "TER",
+                "name": "Teradyne, Inc.",
+                "session_date": "2026-12-29",
+                "price": 224.02999877929688,
+                "prev_close": 228.05999755859375,
+                "change": -4.029998779296875,
+                "change_pct": -1.7670783225635516,
+                "volume": 120234,
+                "volume_change_pct": -95.35004060795916,
+                "wk52_high": 487.91,
+                "wk52_low": 190.91
+              },
+              {
+                "symbol": "INVH",
+                "name": "Invitation Homes Inc.",
+                "session_date": "2026-12-29",
+                "price": 27.674999237060547,
+                "prev_close": 28.1299991607666,
+                "change": -0.4549999237060547,
+                "change_pct": -1.6174900009974083,
+                "volume": 106464,
+                "volume_change_pct": -96.37445939043079,
+                "wk52_high": 30.893,
+                "wk52_low": 24.25
+              },
+              {
+                "symbol": "HRL",
+                "name": "Hormel Foods Corporation",
+                "session_date": "2026-12-29",
+                "price": 18.69499969482422,
+                "prev_close": 18.93000030517578,
+                "change": -0.2350006103515625,
+                "change_pct": -1.2414189464503567,
+                "volume": 135164,
+                "volume_change_pct": -97.27667633784655,
+                "wk52_high": 26.6,
+                "wk52_low": 17.99
+              },
+              {
+                "symbol": "APP",
+                "name": "AppLovin Corporation",
+                "session_date": "2026-12-29",
+                "price": 493.0400085449219,
+                "prev_close": 499.05999755859375,
+                "change": -6.019989013671875,
+                "change_pct": -1.2062655879296513,
+                "volume": 137163,
+                "volume_change_pct": -94.07759067357513,
+                "wk52_high": 699.73,
+                "wk52_low": 225.19
+              },
+              {
+                "symbol": "NXPI",
+                "name": "NXP Semiconductors N.V.",
+                "session_date": "2026-12-29",
+                "price": 268.69000244140625,
+                "prev_close": 271.95001220703125,
+                "change": -3.260009765625,
+                "change_pct": -1.1987533073332632,
+                "volume": 60274,
+                "volume_change_pct": -96.845284203915,
+                "wk52_high": 339.95,
+                "wk52_low": 184.68
+              },
+              {
+                "symbol": "BSX",
+                "name": "Boston Scientific Corporation",
+                "session_date": "2026-12-29",
+                "price": 46.47999954223633,
+                "prev_close": 47.040000915527344,
+                "change": -0.5600013732910156,
+                "change_pct": -1.190479086717377,
+                "volume": 231813,
+                "volume_change_pct": -96.99762984069422,
+                "wk52_high": 100.9,
+                "wk52_low": 39.57
+              },
+              {
+                "symbol": "MCHP",
+                "name": "Microchip Technology Incorporated",
+                "session_date": "2026-12-29",
+                "price": 67.23999786376953,
+                "prev_close": 68.04000091552734,
+                "change": -0.8000030517578125,
+                "change_pct": -1.1757834229764752,
+                "volume": 151893,
+                "volume_change_pct": -98.20758301668594,
+                "wk52_high": 105.91,
+                "wk52_low": 53.42
+              }
+            ],
+            "verified": 20,
+            "target": 20
+          }
+        ],
+        "indices": [
+          {
+            "label": "S&P 500",
+            "level": 7416.45,
+            "change": -2.520214843750182,
+            "change_pct": -0.03396987413034465
+          },
+          {
+            "label": "Nasdaq Composite",
+            "level": 25101.16,
+            "change": 10.529140624999854,
+            "change_pct": 0.04196443160003563
+          },
+          {
+            "label": "Dow Jones",
+            "level": 50498.07,
+            "change": 16.14812499999971,
+            "change_pct": 0.031987936275454466
+          },
+          {
+            "label": "Russell 2000",
+            "level": 2692.1924,
+            "change": -9.207502343750093,
+            "change_pct": -0.34084188482281397
+          }
+        ],
+        "volume_buckets": [],
+        "catalysts": [
+          {
+            "symbol": "MRNA",
+            "change_pct": 3.8074257964890097,
+            "headline": "E2E Networks Limited (E2E.NS) stock price, news, quote and history - Yahoo Finance UK",
+            "publisher": "Yahoo Finance UK"
+          },
+          {
+            "symbol": "OKTA",
+            "change_pct": 3.117286621721164,
+            "headline": "Top 3 Indian Growth Stocks To Watch In October 2026 - Yahoo Finance",
+            "publisher": "Yahoo Finance"
+          },
+          {
+            "symbol": "CRWV",
+            "change_pct": 3.028033898855538,
+            "headline": "India's Nifty 50 falls for fifth session on Mideast worries - Yahoo Finance Singapore",
+            "publisher": "Yahoo Finance Singapore"
+          }
+        ],
+        "volume_computed": 504,
+        "unclassified": 14,
+        "session_date": "2026-12-29",
+        "captured_at": "2026-12-29T14:40:23.025380+00:00",
+        "mode": "live",
+        "finalized": false
       }
     ],
-    "total_verified": 60,
-    "total_target": 60,
+    "total_verified": 100,
+    "total_target": 100,
     "mode": "live",
-    "volume_computed": 747,
+    "volume_computed": 1251,
     "source": "Yahoo Finance regular-session bars (includePrePost=false); Indian universes: official NSE index constituent CSVs.",
     "session_date": "2026-12-29",
     "target_date": null,
     "markets": [
-      "in"
+      "in",
+      "us"
     ],
-    "finalized": true
+    "finalized": false
   },
   "session_date": "2026-12-29",
-  "finalized": true
+  "finalized": false
 }
