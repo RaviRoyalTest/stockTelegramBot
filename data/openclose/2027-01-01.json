@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2027-01-01T14:40:05+00:00",
+  "recorded_at": "2027-01-01T21:05:24+00:00",
   "recorded_by": "telegram",
   "mode": "live",
   "markets": [
@@ -2241,7 +2241,7 @@
         "next_session": "Mon 04-Jan-2027 09:30 ET",
         "label": "U.S.",
         "session_date": "2027-01-01",
-        "captured_at": "2027-01-01T14:40:05.182529+00:00",
+        "captured_at": "2027-01-01T21:05:24.664568+00:00",
         "mode": "live",
         "finalized": false
       }
